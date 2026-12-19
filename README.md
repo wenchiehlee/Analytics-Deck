@@ -1,5 +1,11 @@
 # 📊 Analytics-Deck · 全端點數據觀測中樞
 
+## 入口
+
+[專案索引](MASTER_INDEX.md) · [資料採集](scripts/fetch_analytics.py) · [頁面產生](scripts/build_page.py)
+
+## 專案說明
+
 > **落實「宏觀品牌勳章 × 微觀線性介面 × 實時數據監測」之完整閉環**  
 > 承襲 [UX-Deck](https://wenchiehlee-ux.github.io/UX-Deck/) 的十三隻專案象徵幾何吉祥物（Settled Geometric Mascots），為全生態系 13 個入口端點提供統一的 **流量遙測 (GA4)** 與 **產品行為觀測 (Amplitude)** 儀表板。
 
